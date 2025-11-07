@@ -1,4 +1,4 @@
-package io.github.guisso.jakartaee8.webserviceconsumer;
+package io.github.guisso.webserviceconsumer;
 
 /**
  *
